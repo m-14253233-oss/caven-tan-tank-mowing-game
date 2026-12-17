@@ -1,0 +1,54 @@
+node_modules/
+dist/
+shots/
+.env.local
+/.manus-webdev/preview-identity.json
+# Assets restored from assets.lock.json
+/assets/audio/bgm.mp3
+/assets/audio/boss.mp3
+/assets/audio/coin.mp3
+/assets/audio/engine.mp3
+/assets/audio/explode.mp3
+/assets/audio/hit.mp3
+/assets/audio/levelup.mp3
+/assets/audio/shoot-cannon.mp3
+/assets/audio/shoot-laser.mp3
+/assets/models/boss-mech.glb
+/assets/reference/boss-mech.png
+# Assets restored from assets.lock.json
+/assets/audio/dash.mp3
+/assets/audio/hurt.mp3
+/assets/audio/ui.mp3
+# Assets restored from assets.lock.json
+/assets/share/favicon.png
+/assets/share/og.png
+# Assets restored from assets.lock.json
+/assets/images/home-racetrack.png
+# Assets restored from assets.lock.json
+/assets/images/home-racetrack.jpg
+# Assets restored from assets.lock.json
+/assets/models/blue-supercar-reference.glb
+/assets/models/purple-gold-reference.glb
+/assets/reference/blue-supercar-reference.png
+/assets/reference/purple-gold-car-reference.png
+# Assets restored from assets.lock.json
+/assets/models/aurora-1-reference.glb
+/assets/models/laser-hunter-reference.glb
+# Assets restored from assets.lock.json
+/assets/models/phantom-offroad-reference.glb
+# Assets restored from assets.lock.json
+/assets/models/aurora-1-rework-reference.glb
+/assets/models/crusher-king-rework-reference.glb
+/assets/models/flame-reaper-rework-reference.glb
+/assets/models/laser-hunter-rework-reference.glb
+/assets/models/quantum-reaper-rework-reference.glb
+/assets/models/tesla-storm-rework-reference.glb
+# Assets restored from assets.lock.json
+/assets/models/aether-neon.glb
+/assets/models/anvil-neon.glb
+/assets/models/gale-neon.glb
+/assets/models/magma-neon.glb
+/assets/models/scorpio-neon.glb
+/assets/models/thunder-neon.glb
+# Assets restored from assets.lock.json
+/assets/models/abyss-neon.glb

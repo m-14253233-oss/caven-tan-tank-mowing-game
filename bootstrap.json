@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "build": "neon-hunt-v1",
+  "signalingUrl": "",
+  "iceTransportPolicy": "all"
+}
